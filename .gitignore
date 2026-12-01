@@ -1,0 +1,44 @@
+# Data and everything generated: never committed.
+# It all lives in data/ (raw, processed, models). Only the note explaining it is kept.
+data/*
+!data/README.md
+dataset/
+output/
+*.sqlite
+*.SAFE/
+*.zip
+*.part
+*.tif
+
+# Model weights and the cloned xView3 model code
+*.pth
+*.pt
+weights/
+sar_vessel_detect/
+
+# Installers (ESA SNAP is about 1 GB)
+*.exe
+
+# Secrets (Copernicus / Global Fishing Watch logins)
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+web/dist/
+
+# Editor and Windows clutter
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.stackdump

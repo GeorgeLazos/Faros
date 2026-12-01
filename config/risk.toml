@@ -1,0 +1,8 @@
+# Settings for scoring, the same for every area.
+#
+# It will hold: how many points each flag is worth, how much less a flag weighs when
+# the ship is probably just working, how exposure of the place raises a score, and how
+# fast a score fades.
+#
+# Changing the scoring means editing this file, not the code.
+# Read by src/faros/config.py. Plan step 11. No settings yet.

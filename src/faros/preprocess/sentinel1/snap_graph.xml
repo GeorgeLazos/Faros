@@ -1,0 +1,9 @@
+<!--
+  The recipe ESA SNAP follows for one Sentinel-1 scene. snap.py hands it to SNAP's
+  command-line tool (gpt).
+
+  The stages: precise orbit file, thermal noise removal, border noise removal,
+  calibration, terrain correction onto a map grid, conversion to dB.
+
+  From the hackathon: preprocessing/sentinel1/snap_graph.xml. Plan step 4. Not written yet.
+-->

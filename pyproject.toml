@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "faros"
+version = "0.1.0"
+description = "Finds ships that sail without identifying themselves, by comparing Sentinel-1 radar images with AIS."
+readme = "README.md"
+requires-python = ">=3.12"
+
+# Needed by nearly every step. All have ready-made Windows wheels.
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=3.0",
+    "scipy>=1.13",
+    "pyproj>=3.6",
+    "shapely>=2.0",
+    "geopandas>=1.0",
+    "pyogrio",
+    "rasterio>=1.4",
+    "matplotlib",
+    "pillow",
+]
+
+[project.optional-dependencies]
+# What the xView3 detection model imports. PyTorch itself is not listed, because the GPU
+# build has its own download page. Install it first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   (no NVIDIA GPU: use https://download.pytorch.org/whl/cpu instead)
+detect = [
+    "pycocotools",
+    "pyyaml",
+    "scikit-image",
+    "tqdm",
+]
+dev = [
+    "pytest>=8",
+]
+
+# The `faros` command. It points at src/faros/cli.py, which step 1 of PLAN.md creates.
+[project.scripts]
+faros = "faros.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faros"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

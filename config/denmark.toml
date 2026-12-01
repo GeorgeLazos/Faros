@@ -1,0 +1,9 @@
+# Settings for one area: Danish waters. The base product is built on this file.
+#
+# It will hold: the work area (the Danish EEZ), the start and end dates, where the
+# dataset and the outputs live on this machine, which AIS source to read, how far from
+# shore that source hears ships, and which files to use for the coastline, the depth
+# grid, the cables, the pipelines and the protected areas.
+#
+# A second area is a second file beside this one (for example norway.toml). No code changes.
+# Read by src/faros/config.py. Plan step 1. No settings yet.
