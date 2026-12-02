@@ -33,7 +33,7 @@ vessel, day or night, through cloud. A ship the radar sees but AIS does not is a
 5. **Filtering.** Rules remove what only looks like a dark ship: radar echoes of a large
    ship nearby, wind turbines, and ships whose AIS was simply not received for a while.
 6. **Prediction.** For each dark ship, a heatmap shows where it could be over the next
-   10 hours, built from how past ships sailed from the same spot.
+   10 hours, built from how past ships sailed from the same spot and how ships with similar attributes (size,length,direction) travel (Cross referencing) Also if the ship had previous AIS data before going dark it can contribute.
 7. **Risk.** Each ship gets flags for what it did (stopping over a cable, meeting another
    ship offshore, going silent) and a score that builds up and fades over time.
 
@@ -78,6 +78,7 @@ The full plan is in [PLAN.md](PLAN.md). In short:
   in deep, quiet water.
 - Add more days, then Sentinel-2 optical images, then trained models for a ship's heading
   and likely path.
+- Deeper research into Drone dispatch and tracking technology
 
 ## Running it
 
